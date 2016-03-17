@@ -5,4 +5,7 @@ debug
 
 PlayerDebugMode 1
 
-zxpの解凍→the unarchiver使う
+zxpの解凍
+~~~the unarchiver使う~~~
+brew install unar
+のほうが楽だった。
