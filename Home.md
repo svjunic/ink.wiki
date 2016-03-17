@@ -4,3 +4,5 @@ debug
 /Users/xxxxx/Library/Preferences/com.adobe.CSXS.6.plist
 
 PlayerDebugMode 1
+
+zxpの解凍→the unarchiver使う
